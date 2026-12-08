@@ -2,3 +2,4 @@
 output/
 models/
 dataset/
+inputs/input_*
